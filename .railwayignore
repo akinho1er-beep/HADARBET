@@ -1,0 +1,7 @@
+﻿node_modules/
+.git/
+data/accounts.json
+data/sessions.json
+*.log
+.env
+.env.*
