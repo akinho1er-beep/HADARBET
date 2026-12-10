@@ -1,35 +1,7 @@
-# Secrets — NE JAMAIS versionner
+﻿node_modules/
 .env
-.env.local
-.env.*.local
-
-# Dépendances
-node_modules/
-
-# Données générées (comptes, résultats scrapés)
+.env.*
 data/accounts.json
 data/sessions.json
-
-# Sauvegardes locales
-backup/
-
-# Système
+*.log
 .DS_Store
-Thumbs.db
-*.log
-npm-debug.log*
-
-# recuperation temporaire
-*.avant-fix
-hadar-fix-storage*
-
-backup/
-patch/
-*.zip
-*.log
-*.avant-fix
-*.avant-github
-
-backup-avant-correctifs-*/
-patch/
-sw .js
