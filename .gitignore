@@ -29,3 +29,7 @@ patch/
 *.log
 *.avant-fix
 *.avant-github
+
+backup-avant-correctifs-*/
+patch/
+sw .js
