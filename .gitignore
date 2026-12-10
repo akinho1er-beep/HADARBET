@@ -22,3 +22,10 @@ npm-debug.log*
 # recuperation temporaire
 *.avant-fix
 hadar-fix-storage*
+
+backup/
+patch/
+*.zip
+*.log
+*.avant-fix
+*.avant-github
